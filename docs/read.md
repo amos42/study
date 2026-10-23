@@ -212,16 +212,12 @@ sequenceDiagram
 
 
 
-References
+### References
 
-CodeRabbit State of AI Code Quality Report (Analysed over 470+ Open Source PRs & Repositories)
-
-Anthropic - Building Effective Agents / Agentic Design Patterns (Modularizing Prompts into Micro-Skills)
-
-GeekNews (긱뉴스) / CodeRabbit 연구 분석 : AI는 개발 속도를 높이지만 버그는 1.7배 더 많다
-
-아웃스탠딩 (Outstanding) 테크 섹션 / 브런치(Brunch) AI 아키텍처 칼럼 : "왜 RAG만으로는 부족한가: MCP가 바꿀 LLM 데이터 연동의 미래"
-
-컴투스 온 (Com2uS Tech Blog) : 바이브 코딩을 넘어 AI 시대 개발 프로세스
+* CodeRabbit State of AI Code Quality Report (Analysed over 470+ Open Source PRs & Repositories)
+* Anthropic - Building Effective Agents / Agentic Design Patterns (Modularizing Prompts into Micro-Skills)
+* GeekNews (긱뉴스) / CodeRabbit 연구 분석 : AI는 개발 속도를 높이지만 버그는 1.7배 더 많다
+* 아웃스탠딩 (Outstanding) 테크 섹션 / 브런치(Brunch) AI 아키텍처 칼럼 : "왜 RAG만으로는 부족한가: MCP가 바꿀 LLM 데이터 연동의 미래"
+* 컴투스 온 (Com2uS Tech Blog) : 바이브 코딩을 넘어 AI 시대 개발 프로세스
 
 
