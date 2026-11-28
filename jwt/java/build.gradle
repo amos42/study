@@ -1,0 +1,30 @@
+plugins {
+    id 'application'
+}
+ 
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+ 
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 17
+}
+ 
+repositories {
+    mavenCentral()
+}
+ 
+dependencies {
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.22.0'
+    implementation("io.jsonwebtoken:jjwt-api:0.12.6")
+    runtimeOnly("io.jsonwebtoken:jjwt-impl:0.12.6")
+    runtimeOnly("io.jsonwebtoken:jjwt-jackson:0.12.6")
+    implementation 'org.bouncycastle:bcprov-jdk18on:1.80'
+    implementation 'org.bouncycastle:bcpkix-jdk18on:1.80'
+}
+ 
+application {
+    mainClass = 'Main'
+}

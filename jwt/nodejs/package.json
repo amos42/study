@@ -1,0 +1,13 @@
+{
+  "name": "jwt-nodejs",
+  "version": "1.0.0",
+  "description": "JWT RSA RS256 example in Node.js",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "jsonwebtoken": "^9.0.2"
+  }
+}
