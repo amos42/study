@@ -5,16 +5,26 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "type": "java",
-            "name": "Current File",
+            "name": "Python Debugger",
+            "type": "debugpy",
             "request": "launch",
-            "mainClass": "${file}"
+            "module": "rsa_sample.main",
+            "cwd": "${workspaceFolder}/python",
+            "console": "integratedTerminal",
+            "justMyCode": true
         },
         {
-            "name": "C#: <project-name> Debug",
+            "name": "Java Debug",
+            "type": "java",
+            "request": "launch",
+            "cwd": "${workspaceFolder}/java",
+            "mainClass": "Main"
+        },
+        {
+            "name": "C# Debug",
             "type": "dotnet",
             "request": "launch",
-            "projectPath": "${workspaceFolder}/<relative-path-to-project-folder><project-name>.csproj"
+            "projectPath": "${workspaceFolder}/csharp/RSA_sample.csproj"
         }
     ]
 }
