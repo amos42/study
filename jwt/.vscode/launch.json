@@ -25,6 +25,13 @@
             "type": "dotnet",
             "request": "launch",
             "projectPath": "${workspaceFolder}/csharp/RSA_sample.csproj"
+        },
+        {
+            "name": "Dart Console",
+            "type": "dart",
+            "request": "launch",
+            "program": "lib/main.dart",
+            "cwd": "${workspaceFolder}/flutter"
         }
     ]
 }
