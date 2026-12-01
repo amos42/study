@@ -1,12 +1,6 @@
-import io.jsonwebtoken.Claims;
-import io.jsonwebtoken.JwtException;
-import io.jsonwebtoken.Jwts;
-import java.security.KeyPair;
-import java.security.KeyPairGenerator;
-import java.security.PrivateKey;
-import java.security.PublicKey;
-import java.util.Date;
-import java.util.Map;
+import java.util.*;
+import io.jsonwebtoken.*;
+import java.security.*;
  
 public class Main {
  
