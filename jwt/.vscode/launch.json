@@ -8,7 +8,8 @@
             "name": "Python Debugger",
             "type": "debugpy",
             "request": "launch",
-            "module": "rsa_sample.main",
+            "program": "uv",
+            "args": ["run", "main"],
             "cwd": "${workspaceFolder}/python",
             "console": "integratedTerminal",
             "justMyCode": true
