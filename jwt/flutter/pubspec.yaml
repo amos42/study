@@ -1,0 +1,12 @@
+name: rsa_jwt_sample
+description: "RSA JWT Sample in Dart/Flutter (Console)"
+publish_to: 'none'
+version: 1.0.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  dart_jsonwebtoken: ^3.4.1
+  basic_utils: ^5.8.2
+  pointycastle: ^4.0.0

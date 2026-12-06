@@ -1,11 +1,6 @@
-import io.jsonwebtoken.Claims;
-import io.jsonwebtoken.JwtException;
-import io.jsonwebtoken.Jwts;
-import java.security.KeyPair;
-import java.security.KeyPairGenerator;
-import java.security.PrivateKey;
-import java.security.PublicKey;
-import java.util.Date;
+import java.util.*;
+import io.jsonwebtoken.*;
+import java.security.*;
  
 public class Main {
  
@@ -32,6 +27,12 @@ public class Main {
         long now = System.currentTimeMillis();
         return Jwts.builder()
                 .subject(userId)
+                .claim("key1", "value1")
+                .claim("key2", "value2")
+                .claims(Map.of(
+                    "key3", 1, 
+                    "key4", 2
+                ))
                 .issuedAt(new Date(now))
                 .expiration(new Date(now + 1000 * 60 * 30)) // 30분 유효
                 .signWith(privateKey, Jwts.SIG.RS256) // RS256 알고리즘 지정

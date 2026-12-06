@@ -5,11 +5,17 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "Python Debugger",
+            "name": "Python: uv run main",
             "type": "debugpy",
             "request": "launch",
-            "module": "rsa_sample.main",
+            "program": "${workspaceFolder}/python/.venv/bin/main",
             "cwd": "${workspaceFolder}/python",
+            "python": "uv",
+            "pythonArgs": [
+                "run",
+                "python",
+                "-Xfrozen_modules=off"
+            ],
             "console": "integratedTerminal",
             "justMyCode": true
         },
@@ -25,6 +31,13 @@
             "type": "dotnet",
             "request": "launch",
             "projectPath": "${workspaceFolder}/csharp/RSA_sample.csproj"
+        },
+        {
+            "name": "Dart Console",
+            "type": "dart",
+            "request": "launch",
+            "program": "lib/main.dart",
+            "cwd": "${workspaceFolder}/flutter"
         }
     ]
 }
