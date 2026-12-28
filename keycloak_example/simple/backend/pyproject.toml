@@ -1,0 +1,23 @@
+[project]
+name = "server"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "amos42", email = "amos42@xxxx.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.168.4",
+    "pytest>=9.2.0",
+    "python-keycloak>=7.1.1",
+    "requests>=2.34.2",
+    "uvicorn>=0.58.0",
+]
+
+[project.scripts]
+"main" = "server:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
